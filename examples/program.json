@@ -1,0 +1,71 @@
+{
+  "locale": "en",
+  "days": [
+    {
+      "label": "Push",
+      "times_per_week": 1,
+      "blocks": [
+        {
+          "exercises": [
+            {
+              "exercise_id": "bench-press",
+              "sets": 4
+            },
+            {
+              "exercise_id": "overhead-press",
+              "sets": 3
+            },
+            {
+              "exercise_id": "triceps-pushdown",
+              "sets": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Pull",
+      "times_per_week": 1,
+      "blocks": [
+        {
+          "exercises": [
+            {
+              "exercise_id": "barbell-row",
+              "sets": 4
+            },
+            {
+              "exercise_id": "lat-pulldown",
+              "sets": 3
+            },
+            {
+              "exercise_id": "cable-curl",
+              "sets": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Legs",
+      "times_per_week": 2,
+      "blocks": [
+        {
+          "exercises": [
+            {
+              "exercise_id": "leg-press",
+              "sets": 4
+            },
+            {
+              "exercise_id": "romanian-deadlift",
+              "sets": 3
+            },
+            {
+              "exercise_id": "leg-curl",
+              "sets": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

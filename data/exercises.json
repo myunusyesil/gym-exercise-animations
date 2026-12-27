@@ -1,0 +1,2902 @@
+[
+  {
+    "slug": "ab-wheel-rollout",
+    "name": "Ab Wheel Rollout",
+    "category": "core",
+    "equipment": [
+      "Ab Wheel"
+    ],
+    "primary_muscles": [
+      "Transversus Abdominis",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lumbar",
+      "Shoulder"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/ab-wheel-rollout"
+  },
+  {
+    "slug": "agility-ladder-drill",
+    "name": "Agility Ladder Drill",
+    "category": "functional",
+    "equipment": [
+      "Agility Ladder"
+    ],
+    "primary_muscles": [
+      "Quadriceps",
+      "Gastrocnemius"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring"
+    ]
+  },
+  {
+    "slug": "ankle-circles",
+    "name": "Ankle Circles",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Tibialis Anterior",
+      "Peroneals"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "arm-circle",
+    "name": "Arm Circle",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Rotator Cuff",
+      "Shoulder"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "arnold-press",
+    "name": "Arnold Press",
+    "category": "strength",
+    "equipment": [
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Front Deltoid",
+      "Lateral Deltoid"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ]
+  },
+  {
+    "slug": "assisted-pull-up",
+    "name": "Assisted Pull Up",
+    "category": "strength",
+    "equipment": [
+      "Machine"
+    ],
+    "primary_muscles": [
+      "Latissimus Dorsi"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Mid Back"
+    ]
+  },
+  {
+    "slug": "back-extension",
+    "name": "Back Extension",
+    "category": "isolation",
+    "equipment": [
+      "Hyperextension Bench"
+    ],
+    "primary_muscles": [
+      "Lumbar Region",
+      "Erector Spinae"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring"
+    ]
+  },
+  {
+    "slug": "band-pull-apart",
+    "name": "Band Pull-Apart",
+    "category": "warmup",
+    "equipment": [
+      "Resistance Band"
+    ],
+    "primary_muscles": [
+      "Rear Deltoid",
+      "Rhomboid"
+    ],
+    "secondary_muscles": [
+      "Rhomboid",
+      "Rotator Cuff"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/band-pull-apart"
+  },
+  {
+    "slug": "barbell-row",
+    "name": "Barbell Row",
+    "category": "strength",
+    "equipment": [
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Mid Back",
+      "Rhomboid"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Rear Deltoid"
+    ],
+    "gif": "gifs/barbell-row.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/barbell-row"
+  },
+  {
+    "slug": "battle-ropes",
+    "name": "Battle Ropes",
+    "category": "functional",
+    "equipment": [
+      "Battle Rope"
+    ],
+    "primary_muscles": [
+      "Shoulder",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "gif": "gifs/battle-ropes.gif"
+  },
+  {
+    "slug": "bayesian-cable-curl",
+    "name": "Bayesian Cable Curl",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Brachialis"
+    ]
+  },
+  {
+    "slug": "bench-dips",
+    "name": "Bench Dips",
+    "category": "isolation",
+    "equipment": [
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid",
+      "Chest"
+    ]
+  },
+  {
+    "slug": "bench-press",
+    "name": "Bench Press",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Chest (Sternal)"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid",
+      "Triceps"
+    ],
+    "gif": "gifs/bench-press.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/bench-press"
+  },
+  {
+    "slug": "bent-over-lateral-raise",
+    "name": "Bent Over Lateral Raise",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Rear Deltoid"
+    ],
+    "secondary_muscles": [
+      "Rhomboid"
+    ]
+  },
+  {
+    "slug": "bird-dog",
+    "name": "Bird Dog",
+    "category": "core",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Core",
+      "Erector Spinae"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus",
+      "Shoulder"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/bird-dog"
+  },
+  {
+    "slug": "bodyweight-squat",
+    "name": "Bodyweight Squat",
+    "category": "strength",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring",
+      "Core"
+    ]
+  },
+  {
+    "slug": "box-squat",
+    "name": "Box Squat",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Box"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Gluteus Maximus"
+    ]
+  },
+  {
+    "slug": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "category": "strength",
+    "equipment": [
+      "Dumbbell",
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus",
+      "Gluteus Medius"
+    ],
+    "gif": "gifs/bulgarian-split-squat.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/bulgarian-split-squat"
+  },
+  {
+    "slug": "burpee",
+    "name": "Burpee",
+    "category": "functional",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Quadriceps",
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Front Deltoid",
+      "Triceps",
+      "Gluteus Maximus"
+    ],
+    "gif": "gifs/burpee.gif"
+  },
+  {
+    "slug": "butt-kicks",
+    "name": "Butt Kicks",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Gastrocnemius"
+    ]
+  },
+  {
+    "slug": "cable-crossover",
+    "name": "Cable Crossover",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Chest (Sternal)",
+      "Inner Chest"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "cable-crunch",
+    "name": "Cable Crunch",
+    "category": "core",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Rectus Abdominis"
+    ],
+    "secondary_muscles": [
+      "Oblique"
+    ]
+  },
+  {
+    "slug": "cable-curl",
+    "name": "Cable Curl",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Brachialis"
+    ],
+    "gif": "gifs/cable-curl.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/cable-curl"
+  },
+  {
+    "slug": "cable-kickback",
+    "name": "Cable Kickback",
+    "category": "isolation",
+    "equipment": [],
+    "primary_muscles": [
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Hamstring"
+    ]
+  },
+  {
+    "slug": "cable-lateral-raise",
+    "name": "Cable Lateral Raise",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Lateral Deltoid"
+    ],
+    "secondary_muscles": [],
+    "gif": "gifs/cable-lateral-raise.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/cable-lateral-raise"
+  },
+  {
+    "slug": "cable-pull-through",
+    "name": "Cable Pull Through",
+    "category": "strength",
+    "equipment": [
+      "Cable Machine",
+      "Rope"
+    ],
+    "primary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Lumbar Region",
+      "Core"
+    ]
+  },
+  {
+    "slug": "cable-row",
+    "name": "Cable Row",
+    "category": "strength",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Mid Back",
+      "Rhomboid"
+    ],
+    "secondary_muscles": [
+      "Rear Deltoid",
+      "Biceps"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/cable-row"
+  },
+  {
+    "slug": "cable-woodchop",
+    "name": "Cable Woodchop",
+    "category": "core",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Oblique"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Shoulder"
+    ]
+  },
+  {
+    "slug": "calf-raise",
+    "name": "Calf Raise",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Gastrocnemius",
+      "Soleus"
+    ],
+    "secondary_muscles": [],
+    "guide": "https://gymcheckapp.com/en/exercises/calf-raise"
+  },
+  {
+    "slug": "calf-stretch",
+    "name": "Calf Stretch",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ],
+    "primary_muscles": [
+      "Gastrocnemius",
+      "Soleus"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "cat-cow",
+    "name": "Cat Cow",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Erector Spinae",
+      "Multifidus"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ]
+  },
+  {
+    "slug": "chest-dips",
+    "name": "Chest Dips",
+    "category": "strength",
+    "equipment": [
+      "Parallel Bars"
+    ],
+    "primary_muscles": [
+      "Lower Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "chest-press",
+    "name": "Chest Press",
+    "category": "strength",
+    "equipment": [
+      "Machine"
+    ],
+    "primary_muscles": [
+      "Front Deltoid",
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ]
+  },
+  {
+    "slug": "chest-supported-row",
+    "name": "Chest Supported Row",
+    "category": "strength",
+    "equipment": [
+      "Incline Bench",
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Mid Back",
+      "Rhomboid"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Rear Deltoid"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/chest-supported-row"
+  },
+  {
+    "slug": "childs-pose",
+    "name": "Child's Pose",
+    "category": "mobility",
+    "equipment": [],
+    "primary_muscles": [
+      "Thoracic Spine",
+      "Hip Flexors"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus"
+    ]
+  },
+  {
+    "slug": "chin-up",
+    "name": "Chin Up",
+    "category": "strength",
+    "equipment": [
+      "Pull-Up Bar"
+    ],
+    "primary_muscles": [
+      "Latissimus Dorsi",
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Mid Back"
+    ]
+  },
+  {
+    "slug": "clamshell",
+    "name": "Clamshell",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight",
+      "Resistance Band"
+    ],
+    "primary_muscles": [
+      "Gluteus Medius",
+      "Hip Abductors"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "close-grip-bench-press",
+    "name": "Close Grip Bench Press",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "concentration-curl",
+    "name": "Concentration Curl",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "cone-drill",
+    "name": "Cone Drill",
+    "category": "functional",
+    "equipment": [
+      "Cones"
+    ],
+    "primary_muscles": [
+      "Quadriceps",
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Gastrocnemius",
+      "Hamstring"
+    ]
+  },
+  {
+    "slug": "copenhagen-plank",
+    "name": "Copenhagen Plank",
+    "category": "core",
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Adductors",
+      "Oblique",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Abductors"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/copenhagen-plank"
+  },
+  {
+    "slug": "couch-stretch",
+    "name": "Couch Stretch",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ],
+    "primary_muscles": [
+      "Hip Flexors",
+      "Quadriceps"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "cross-body-hammer-curl",
+    "name": "Cross Body Hammer Curl",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Brachialis"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Brachioradialis"
+    ]
+  },
+  {
+    "slug": "crunch",
+    "name": "Crunch",
+    "category": "core",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Rectus Abdominis"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "dead-bug",
+    "name": "Dead Bug",
+    "category": "core",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Transversus Abdominis",
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "gif": "gifs/dead-bug.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/dead-bug"
+  },
+  {
+    "slug": "dead-hang",
+    "name": "Dead Hang",
+    "category": "mobility",
+    "equipment": [],
+    "primary_muscles": [
+      "Latissimus Dorsi",
+      "Forearm Flexors"
+    ],
+    "secondary_muscles": [
+      "Shoulder",
+      "Core"
+    ]
+  },
+  {
+    "slug": "deadlift",
+    "name": "Deadlift",
+    "category": "strength",
+    "equipment": [
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Lumbar Region",
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Trapezius",
+      "Core"
+    ],
+    "gif": "gifs/deadlift.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/deadlift"
+  },
+  {
+    "slug": "decline-barbell-press",
+    "name": "Decline Barbell Press",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Decline Bank"
+    ],
+    "primary_muscles": [
+      "Lower Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "deep-squat-hold",
+    "name": "Deep Squat Hold",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hip Flexors",
+      "Tibialis Anterior"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Core"
+    ]
+  },
+  {
+    "slug": "diamond-push-up",
+    "name": "Diamond Push Up",
+    "category": "strength",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "dips",
+    "name": "Dips",
+    "category": "isolation",
+    "equipment": [
+      "Parallel Bars"
+    ],
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Lower Chest",
+      "Front Deltoid"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/dips"
+  },
+  {
+    "slug": "donkey-calf-raise",
+    "name": "Donkey Calf Raise",
+    "category": "isolation",
+    "equipment": [
+      "Machine",
+      "Partner"
+    ],
+    "primary_muscles": [
+      "Gastrocnemius"
+    ],
+    "secondary_muscles": [
+      "Soleus"
+    ]
+  },
+  {
+    "slug": "donkey-kick",
+    "name": "Donkey Kick",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "dragon-flag",
+    "name": "Dragon Flag",
+    "category": "core",
+    "equipment": [
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Rectus Abdominis",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lumbar",
+      "Shoulder"
+    ]
+  },
+  {
+    "slug": "dumbbell-fly",
+    "name": "Dumbbell Fly",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell",
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Chest (Sternal)"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "dumbbell-pullover",
+    "name": "Dumbbell Pullover",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell",
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Latissimus Dorsi"
+    ],
+    "secondary_muscles": [
+      "Triceps (Long Head)",
+      "Chest"
+    ]
+  },
+  {
+    "slug": "dumbbell-row",
+    "name": "Dumbbell Row",
+    "category": "strength",
+    "equipment": [
+      "Dumbbell",
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Latissimus Dorsi",
+      "Mid Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Rear Deltoid"
+    ],
+    "gif": "gifs/dumbbell-row.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/dumbbell-row"
+  },
+  {
+    "slug": "dumbbell-triceps-kickback",
+    "name": "Dumbbell Triceps Kickback",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Triceps (Lateral Head)"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "dynamic-hip-swing",
+    "name": "Dynamic Hip Swing",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hip Flexors",
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ]
+  },
+  {
+    "slug": "face-pull",
+    "name": "Face Pull",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Rear Deltoid",
+      "Rotator Cuff"
+    ],
+    "secondary_muscles": [
+      "External Rotators"
+    ],
+    "gif": "gifs/face-pull.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/face-pull"
+  },
+  {
+    "slug": "face-pull-with-external-rotation",
+    "name": "Face Pull with External Rotation",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Rear Deltoid",
+      "Rotator Cuff"
+    ],
+    "secondary_muscles": [
+      "Rhomboid",
+      "External Rotators"
+    ]
+  },
+  {
+    "slug": "farmers-walk",
+    "name": "Farmers Walk",
+    "category": "functional",
+    "equipment": [
+      "Dumbbell",
+      "Kettlebell",
+      "Trap Bar"
+    ],
+    "primary_muscles": [
+      "Core",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Forearm Flexors",
+      "Quadriceps"
+    ]
+  },
+  {
+    "slug": "figure-4-stretch",
+    "name": "Figure 4 Stretch",
+    "category": "mobility",
+    "equipment": [],
+    "primary_muscles": [
+      "Piriformis",
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ]
+  },
+  {
+    "slug": "fire-hydrant",
+    "name": "Fire Hydrant",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Gluteus Medius"
+    ],
+    "secondary_muscles": [
+      "Hip Abductors"
+    ]
+  },
+  {
+    "slug": "foam-roller-it-band",
+    "name": "Foam Roller IT Band",
+    "category": "mobility",
+    "equipment": [
+      "Foam Roller"
+    ],
+    "primary_muscles": [
+      "Tensor Fasciae Latae",
+      "Vastus Lateralis"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "foam-roller-thoracic",
+    "name": "Foam Roller Thoracic",
+    "category": "mobility",
+    "equipment": [
+      "Foam Roller"
+    ],
+    "primary_muscles": [
+      "Erector Spinae"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "front-raise",
+    "name": "Front Raise",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell",
+      "Barbell",
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Front Deltoid"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "glute-bridge",
+    "name": "Glute Bridge",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Core"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/glute-bridge"
+  },
+  {
+    "slug": "good-morning",
+    "name": "Good Morning",
+    "category": "strength",
+    "equipment": [
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Lumbar Region",
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus"
+    ]
+  },
+  {
+    "slug": "hack-squat",
+    "name": "Hack Squat",
+    "category": "strength",
+    "equipment": [
+      "Machine"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus"
+    ]
+  },
+  {
+    "slug": "hamstring-stretch",
+    "name": "Hamstring Stretch",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hamstring"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "handstand",
+    "name": "Handstand",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Front Deltoid",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Trapezius",
+      "Forearm Flexors"
+    ]
+  },
+  {
+    "slug": "hang-clean",
+    "name": "Hang Clean",
+    "category": "functional",
+    "equipment": [
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Shoulder"
+    ]
+  },
+  {
+    "slug": "hanging-knee-raise",
+    "name": "Hanging Knee Raise",
+    "category": "core",
+    "equipment": [
+      "Pull-Up Bar"
+    ],
+    "primary_muscles": [
+      "Lower Abdomen",
+      "Hip Flexors"
+    ],
+    "secondary_muscles": [
+      "Oblique",
+      "Rectus Abdominis"
+    ]
+  },
+  {
+    "slug": "high-cable-fly",
+    "name": "High Cable Fly",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Lower Chest"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "high-knees",
+    "name": "High Knees",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hip Flexors",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Gastrocnemius"
+    ]
+  },
+  {
+    "slug": "hip-abduction-machine",
+    "name": "Hip Abduction Machine",
+    "category": "strength",
+    "equipment": [
+      "Machine"
+    ],
+    "primary_muscles": [
+      "Hip Abductors",
+      "Gluteus Medius"
+    ],
+    "secondary_muscles": [
+      "Tensor Fasciae Latae",
+      "Gluteus Minimus"
+    ]
+  },
+  {
+    "slug": "hip-adduction-machine",
+    "name": "Hip Adduction Machine",
+    "category": "strength",
+    "equipment": [
+      "Machine"
+    ],
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Gracilis",
+      "Pectineus"
+    ]
+  },
+  {
+    "slug": "hip-circle",
+    "name": "Hip Circle",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hip Flexors",
+      "Gluteus"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ]
+  },
+  {
+    "slug": "hip-flexor-stretch",
+    "name": "Hip Flexor Stretch",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hip Flexors",
+      "Psoas"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ]
+  },
+  {
+    "slug": "hip-hinge-pattern",
+    "name": "Hip Hinge Pattern",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hamstring",
+      "Lumbar Region"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus"
+    ]
+  },
+  {
+    "slug": "hip-thrust",
+    "name": "Hip Thrust",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Core"
+    ],
+    "gif": "gifs/hip-thrust.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/hip-thrust"
+  },
+  {
+    "slug": "hollow-body-hold",
+    "name": "Hollow Body Hold",
+    "category": "core",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Transversus Abdominis",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ]
+  },
+  {
+    "slug": "inchworm",
+    "name": "Inchworm",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hamstring",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulder",
+      "Hip Flexors"
+    ]
+  },
+  {
+    "slug": "incline-barbell-press",
+    "name": "Incline Barbell Press",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Incline Bench"
+    ],
+    "primary_muscles": [
+      "Chest (Clavicular)"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid",
+      "Triceps"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/incline-barbell-press"
+  },
+  {
+    "slug": "incline-dumbbell-curl",
+    "name": "Incline Dumbbell Curl",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell",
+      "Incline Bench"
+    ],
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Brachialis"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/incline-dumbbell-curl"
+  },
+  {
+    "slug": "incline-dumbbell-fly",
+    "name": "Incline Dumbbell Fly",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell",
+      "Incline Bench"
+    ],
+    "primary_muscles": [
+      "Chest (Clavicular)"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "incline-push-up",
+    "name": "Incline Push Up",
+    "category": "strength",
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid",
+      "Triceps",
+      "Core"
+    ]
+  },
+  {
+    "slug": "inverted-row",
+    "name": "Inverted Row",
+    "category": "strength",
+    "equipment": [
+      "Bodyweight",
+      "Barbell",
+      "Power Rack"
+    ],
+    "primary_muscles": [
+      "Mid Back",
+      "Rhomboid"
+    ],
+    "secondary_muscles": [
+      "Latissimus Dorsi",
+      "Biceps",
+      "Rear Deltoid"
+    ]
+  },
+  {
+    "slug": "jm-press",
+    "name": "JM Press",
+    "category": "strength",
+    "equipment": [
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "jog",
+    "name": "Jog",
+    "category": "cardio",
+    "equipment": [],
+    "primary_muscles": [
+      "Quadriceps",
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Gastrocnemius",
+      "Core"
+    ]
+  },
+  {
+    "slug": "jump-squat",
+    "name": "Jump Squat",
+    "category": "functional",
+    "equipment": [
+      "Bodyweight",
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Core",
+      "Gluteus Maximus"
+    ]
+  },
+  {
+    "slug": "jumping-jacks",
+    "name": "Jumping Jacks",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hip Abductors",
+      "Gastrocnemius"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Shoulder"
+    ],
+    "gif": "gifs/jumping-jacks.gif"
+  },
+  {
+    "slug": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "category": "functional",
+    "equipment": [
+      "Kettlebell"
+    ],
+    "primary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Shoulder"
+    ],
+    "gif": "gifs/kettlebell-swing.gif"
+  },
+  {
+    "slug": "knee-push-up",
+    "name": "Knee Push Up",
+    "category": "strength",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid",
+      "Triceps",
+      "Core"
+    ]
+  },
+  {
+    "slug": "knee-to-chest-drive",
+    "name": "Knee to Chest Drive",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hip Flexors",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ]
+  },
+  {
+    "slug": "l-sit-tuck",
+    "name": "L-Sit Tuck",
+    "category": "core",
+    "equipment": [],
+    "primary_muscles": [
+      "Core",
+      "Hip Flexors"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "ladder-drill",
+    "name": "Ladder Drill",
+    "category": "cardio",
+    "equipment": [
+      "Stairs"
+    ],
+    "primary_muscles": [
+      "Quadriceps",
+      "Gastrocnemius"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring"
+    ]
+  },
+  {
+    "slug": "landmine-press",
+    "name": "Landmine Press",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Front Deltoid",
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core",
+      "Serratus Anterior"
+    ]
+  },
+  {
+    "slug": "lat-pulldown",
+    "name": "Lat Pulldown",
+    "category": "strength",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Latissimus Dorsi"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Scapular Depressors"
+    ],
+    "gif": "gifs/lat-pulldown.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/lat-pulldown"
+  },
+  {
+    "slug": "lateral-band-walk",
+    "name": "Lateral Band Walk",
+    "category": "warmup",
+    "equipment": [
+      "Resistance Band"
+    ],
+    "primary_muscles": [
+      "Gluteus Medius"
+    ],
+    "secondary_muscles": [
+      "Hip Abductors"
+    ]
+  },
+  {
+    "slug": "lateral-bound",
+    "name": "Lateral Bound",
+    "category": "functional",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Gastrocnemius",
+      "Gluteus Medius"
+    ]
+  },
+  {
+    "slug": "leg-curl",
+    "name": "Leg Curl",
+    "category": "isolation",
+    "equipment": [
+      "Machine"
+    ],
+    "primary_muscles": [
+      "Hamstring"
+    ],
+    "secondary_muscles": [],
+    "gif": "gifs/leg-curl.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/leg-curl"
+  },
+  {
+    "slug": "leg-extension",
+    "name": "Leg Extension",
+    "category": "isolation",
+    "equipment": [
+      "Machine"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [],
+    "gif": "gifs/leg-extension.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/leg-extension"
+  },
+  {
+    "slug": "leg-press",
+    "name": "Leg Press",
+    "category": "strength",
+    "equipment": [
+      "Machine"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Gluteus Maximus"
+    ],
+    "gif": "gifs/leg-press.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/leg-press"
+  },
+  {
+    "slug": "leg-press-calf-raise",
+    "name": "Leg Press Calf Raise",
+    "category": "isolation",
+    "equipment": [],
+    "primary_muscles": [
+      "Gastrocnemius",
+      "Soleus"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "leg-raise",
+    "name": "Leg Raise",
+    "category": "core",
+    "equipment": [
+      "Pull-Up Bar"
+    ],
+    "primary_muscles": [
+      "Lower Abdomen",
+      "Hip Flexors"
+    ],
+    "secondary_muscles": [
+      "Oblique"
+    ]
+  },
+  {
+    "slug": "leg-swing",
+    "name": "Leg Swing",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hip Flexors",
+      "Hamstring"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "low-cable-fly",
+    "name": "Low Cable Fly",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Chest (Clavicular)",
+      "Upper Chest"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid"
+    ]
+  },
+  {
+    "slug": "lunge",
+    "name": "Lunge",
+    "category": "strength",
+    "equipment": [
+      "Bodyweight",
+      "Dumbbell",
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Core",
+      "Gluteus Maximus"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/lunge"
+  },
+  {
+    "slug": "machine-row",
+    "name": "Machine Row",
+    "category": "strength",
+    "equipment": [
+      "Machine"
+    ],
+    "primary_muscles": [
+      "Mid Back",
+      "Rhomboid"
+    ],
+    "secondary_muscles": [
+      "Rear Deltoid"
+    ]
+  },
+  {
+    "slug": "mcgill-curl-up",
+    "name": "McGill Curl Up",
+    "category": "core",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Rectus Abdominis"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "mcgill-side-bridge",
+    "name": "McGill Side Bridge",
+    "category": "core",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Quadratus Lumborum",
+      "Oblique"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "meadows-row",
+    "name": "Meadows Row",
+    "category": "strength",
+    "equipment": [
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Latissimus Dorsi",
+      "Mid Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Rear Deltoid"
+    ]
+  },
+  {
+    "slug": "medicine-ball-rotational-throw",
+    "name": "Medicine Ball Rotational Throw",
+    "category": "functional",
+    "equipment": [
+      "Medicine Ball",
+      "Wall"
+    ],
+    "primary_muscles": [
+      "Oblique",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulder",
+      "Gluteus"
+    ]
+  },
+  {
+    "slug": "medicine-ball-slam",
+    "name": "Medicine Ball Slam",
+    "category": "functional",
+    "equipment": [
+      "Medicine Ball"
+    ],
+    "primary_muscles": [
+      "Core",
+      "Shoulder"
+    ],
+    "secondary_muscles": [
+      "Latissimus Dorsi",
+      "Triceps"
+    ],
+    "gif": "gifs/medicine-ball-slam.gif"
+  },
+  {
+    "slug": "military-press",
+    "name": "Military Press",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Front Deltoid",
+      "Lateral Deltoid"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Trapezius (Upper)"
+    ]
+  },
+  {
+    "slug": "monster-walk",
+    "name": "Monster Walk",
+    "category": "warmup",
+    "equipment": [
+      "Resistance Band"
+    ],
+    "primary_muscles": [
+      "Gluteus Medius",
+      "Hip Abductors"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "mountain-climber",
+    "name": "Mountain Climber",
+    "category": "core",
+    "equipment": [],
+    "primary_muscles": [
+      "Core",
+      "Hip Flexors"
+    ],
+    "secondary_muscles": [
+      "Shoulder",
+      "Quadriceps"
+    ],
+    "gif": "gifs/mountain-climber.gif"
+  },
+  {
+    "slug": "nordic-curl",
+    "name": "Nordic Curl",
+    "category": "strength",
+    "equipment": [
+      "Bodyweight",
+      "Partner"
+    ],
+    "primary_muscles": [
+      "Hamstring"
+    ],
+    "secondary_muscles": [],
+    "guide": "https://gymcheckapp.com/en/exercises/nordic-curl"
+  },
+  {
+    "slug": "overhead-dumbbell-triceps-extension",
+    "name": "Overhead Dumbbell Triceps Extension",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Triceps (Long Head)"
+    ],
+    "secondary_muscles": [],
+    "guide": "https://gymcheckapp.com/en/exercises/overhead-dumbbell-triceps-extension"
+  },
+  {
+    "slug": "overhead-press",
+    "name": "Overhead Press",
+    "category": "strength",
+    "equipment": [
+      "Dumbbell",
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Front Deltoid",
+      "Lateral Deltoid"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "gif": "gifs/overhead-press.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/overhead-press"
+  },
+  {
+    "slug": "pallof-press",
+    "name": "Pallof Press",
+    "category": "core",
+    "equipment": [
+      "Cable Machine",
+      "Resistance Band"
+    ],
+    "primary_muscles": [
+      "Core",
+      "Oblique"
+    ],
+    "secondary_muscles": [
+      "Shoulder"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/pallof-press"
+  },
+  {
+    "slug": "pec-deck-fly",
+    "name": "Pec Deck Fly",
+    "category": "isolation",
+    "equipment": [
+      "Machine",
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Inner Chest"
+    ],
+    "secondary_muscles": [
+      "Chest"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/pec-deck-fly"
+  },
+  {
+    "slug": "pendlay-row",
+    "name": "Pendlay Row",
+    "category": "strength",
+    "equipment": [
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Mid Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Rear Deltoid"
+    ]
+  },
+  {
+    "slug": "pigeon-pose",
+    "name": "Pigeon Pose",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Piriformis",
+      "Gluteus"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ]
+  },
+  {
+    "slug": "plank-shoulder-tap",
+    "name": "Plank + Shoulder Tap",
+    "category": "core",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Core",
+      "Oblique"
+    ],
+    "secondary_muscles": [
+      "Shoulder",
+      "Gluteus"
+    ]
+  },
+  {
+    "slug": "plate-pinch-hold",
+    "name": "Plate Pinch Hold",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Forearm Flexors"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "power-clean",
+    "name": "Power Clean",
+    "category": "functional",
+    "equipment": [
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Shoulder",
+      "Core"
+    ]
+  },
+  {
+    "slug": "preacher-curl",
+    "name": "Preacher Curl",
+    "category": "isolation",
+    "equipment": [
+      "Barbell",
+      "Dumbbell",
+      "EZ Bar"
+    ],
+    "primary_muscles": [
+      "Biceps (Lower)"
+    ],
+    "secondary_muscles": [],
+    "gif": "gifs/preacher-curl.gif"
+  },
+  {
+    "slug": "pull-up",
+    "name": "Pull Up",
+    "category": "strength",
+    "equipment": [
+      "Pull-Up Bar"
+    ],
+    "primary_muscles": [
+      "Latissimus Dorsi"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Mid Back"
+    ],
+    "gif": "gifs/pull-up.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/pull-up"
+  },
+  {
+    "slug": "push-press",
+    "name": "Push Press",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Front Deltoid",
+      "Lateral Deltoid"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ]
+  },
+  {
+    "slug": "rack-pull",
+    "name": "Rack Pull",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Power Rack"
+    ],
+    "primary_muscles": [
+      "Lumbar Region",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring"
+    ]
+  },
+  {
+    "slug": "rear-delt-fly",
+    "name": "Rear Delt Fly",
+    "category": "isolation",
+    "equipment": [],
+    "primary_muscles": [
+      "Rear Deltoid"
+    ],
+    "secondary_muscles": [
+      "Rhomboid",
+      "Trapezius"
+    ]
+  },
+  {
+    "slug": "rear-delt-row",
+    "name": "Rear Delt Row",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell",
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Rear Deltoid"
+    ],
+    "secondary_muscles": [
+      "Rhomboid",
+      "Mid Back"
+    ]
+  },
+  {
+    "slug": "reverse-crunch",
+    "name": "Reverse Crunch",
+    "category": "core",
+    "equipment": [],
+    "primary_muscles": [
+      "Rectus Abdominis"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ]
+  },
+  {
+    "slug": "reverse-curl",
+    "name": "Reverse Curl",
+    "category": "isolation",
+    "equipment": [
+      "Barbell",
+      "EZ Bar",
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Brachioradialis"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ]
+  },
+  {
+    "slug": "reverse-hyperextension",
+    "name": "Reverse Hyperextension",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Erector Spinae",
+      "Gluteus Medius"
+    ]
+  },
+  {
+    "slug": "reverse-lunge",
+    "name": "Reverse Lunge",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Quadriceps",
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Gastrocnemius"
+    ]
+  },
+  {
+    "slug": "reverse-pec-deck-fly",
+    "name": "Reverse Pec Deck Fly",
+    "category": "isolation",
+    "equipment": [
+      "Machine"
+    ],
+    "primary_muscles": [
+      "Rear Deltoid"
+    ],
+    "secondary_muscles": [
+      "Rhomboid",
+      "Mid Back"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/reverse-pec-deck-fly"
+  },
+  {
+    "slug": "romanian-deadlift",
+    "name": "Romanian Deadlift",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Hamstring",
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Lumbar Region"
+    ],
+    "gif": "gifs/romanian-deadlift.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/romanian-deadlift"
+  },
+  {
+    "slug": "russian-twist",
+    "name": "Russian Twist",
+    "category": "core",
+    "equipment": [
+      "Bodyweight",
+      "Dumbbell",
+      "Medicine Ball"
+    ],
+    "primary_muscles": [
+      "Oblique"
+    ],
+    "secondary_muscles": [
+      "Rectus Abdominis"
+    ],
+    "gif": "gifs/russian-twist.gif"
+  },
+  {
+    "slug": "scapular-wall-slide",
+    "name": "Scapular Wall Slide",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ],
+    "primary_muscles": [
+      "Scapular Stabilizers",
+      "Rhomboid"
+    ],
+    "secondary_muscles": [
+      "Rotator Cuff"
+    ]
+  },
+  {
+    "slug": "seated-hip-drop",
+    "name": "Seated Hip Drop",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hip Abductors",
+      "Tensor Fasciae Latae"
+    ],
+    "secondary_muscles": [
+      "Piriformis",
+      "IT Band"
+    ]
+  },
+  {
+    "slug": "seated-twist",
+    "name": "Seated Twist",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Oblique",
+      "Erector Spinae"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ]
+  },
+  {
+    "slug": "shoulder-dislocate",
+    "name": "Shoulder Dislocate",
+    "category": "mobility",
+    "equipment": [
+      "Resistance Band",
+      "PVC Pipe"
+    ],
+    "primary_muscles": [
+      "Shoulder Capsule",
+      "Rotator Cuff"
+    ],
+    "secondary_muscles": [
+      "Front Deltoid",
+      "Rear Deltoid"
+    ]
+  },
+  {
+    "slug": "shoulder-press",
+    "name": "Shoulder Press",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Front Deltoid",
+      "Lateral Deltoid"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/shoulder-press"
+  },
+  {
+    "slug": "shrug",
+    "name": "Shrug",
+    "category": "isolation",
+    "equipment": [
+      "Barbell",
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Trapezius (Upper)"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "side-bend",
+    "name": "Side Bend",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Oblique"
+    ],
+    "secondary_muscles": [
+      "Quadratus Lumborum"
+    ]
+  },
+  {
+    "slug": "side-lunge",
+    "name": "Side Lunge",
+    "category": "strength",
+    "equipment": [
+      "Bodyweight",
+      "Dumbbell",
+      "Kettlebell"
+    ],
+    "primary_muscles": [
+      "Quadriceps",
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus",
+      "Gluteus Medius",
+      "Hamstring"
+    ]
+  },
+  {
+    "slug": "side-plank",
+    "name": "Side Plank",
+    "category": "core",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Oblique",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulder",
+      "Hip Abductors"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/side-plank"
+  },
+  {
+    "slug": "single-leg-calf-raise",
+    "name": "Single Leg Calf Raise",
+    "category": "isolation",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Gastrocnemius",
+      "Soleus"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "single-leg-glute-bridge",
+    "name": "Single Leg Glute Bridge",
+    "category": "isolation",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Hip Abductors"
+    ],
+    "guide": "https://gymcheckapp.com/en/exercises/single-leg-glute-bridge"
+  },
+  {
+    "slug": "single-leg-hop",
+    "name": "Single Leg Hop",
+    "category": "functional",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Gastrocnemius",
+      "Gluteus Maximus"
+    ]
+  },
+  {
+    "slug": "single-leg-romanian-deadlift",
+    "name": "Single Leg Romanian Deadlift",
+    "category": "strength",
+    "equipment": [
+      "Dumbbell",
+      "Kettlebell"
+    ],
+    "primary_muscles": [
+      "Hamstring",
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Gluteus Medius",
+      "Lumbar Region",
+      "Core"
+    ]
+  },
+  {
+    "slug": "sissy-squat",
+    "name": "Sissy Squat",
+    "category": "isolation",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "sit-up",
+    "name": "Sit-Up",
+    "category": "core",
+    "equipment": [],
+    "primary_muscles": [
+      "Rectus Abdominis"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors",
+      "Oblique"
+    ]
+  },
+  {
+    "slug": "skull-crusher",
+    "name": "Skull Crusher",
+    "category": "isolation",
+    "equipment": [
+      "Barbell",
+      "EZ Bar",
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Triceps (Long Head)"
+    ],
+    "secondary_muscles": [],
+    "gif": "gifs/skull-crusher.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/skull-crusher"
+  },
+  {
+    "slug": "sled-push",
+    "name": "Sled Push",
+    "category": "functional",
+    "equipment": [
+      "Sled"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Shoulder",
+      "Gluteus Maximus"
+    ],
+    "gif": "gifs/sled-push.gif"
+  },
+  {
+    "slug": "snatch",
+    "name": "Snatch",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Trapezius",
+      "Shoulder"
+    ]
+  },
+  {
+    "slug": "spider-curl",
+    "name": "Spider Curl",
+    "category": "isolation",
+    "equipment": [
+      "Dumbbell",
+      "EZ Bar"
+    ],
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "split-squat",
+    "name": "Split Squat",
+    "category": "strength",
+    "equipment": [
+      "Bodyweight",
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Gluteus Maximus"
+    ]
+  },
+  {
+    "slug": "sprint-interval",
+    "name": "Sprint Interval",
+    "category": "cardio",
+    "equipment": [
+      "Treadmill",
+      "Bike"
+    ],
+    "primary_muscles": [
+      "Quadriceps",
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Gastrocnemius",
+      "Hamstring"
+    ]
+  },
+  {
+    "slug": "standing-quad-stretch",
+    "name": "Standing Quad Stretch",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ]
+  },
+  {
+    "slug": "step-up",
+    "name": "Step Up",
+    "category": "strength",
+    "equipment": [
+      "Bodyweight",
+      "Dumbbell",
+      "Box"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring",
+      "Gluteus Medius"
+    ]
+  },
+  {
+    "slug": "stiff-leg-deadlift",
+    "name": "Stiff Leg Deadlift",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Hamstring",
+      "Lumbar Region"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus"
+    ]
+  },
+  {
+    "slug": "stir-the-pot",
+    "name": "Stir The Pot",
+    "category": "core",
+    "equipment": [
+      "Swiss Ball"
+    ],
+    "primary_muscles": [
+      "Core",
+      "Transversus Abdominis"
+    ],
+    "secondary_muscles": [
+      "Shoulder"
+    ]
+  },
+  {
+    "slug": "straight-arm-pulldown",
+    "name": "Straight Arm Pulldown",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Latissimus Dorsi"
+    ],
+    "secondary_muscles": [
+      "Triceps (Long Head)"
+    ]
+  },
+  {
+    "slug": "suitcase-carry",
+    "name": "Suitcase Carry",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Core",
+      "Oblique",
+      "Forearm Flexors"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Quadratus Lumborum"
+    ]
+  },
+  {
+    "slug": "sumo-deadlift",
+    "name": "Sumo Deadlift",
+    "category": "strength",
+    "equipment": [
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Gluteus Maximus",
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Lumbar"
+    ]
+  },
+  {
+    "slug": "sumo-squat",
+    "name": "Sumo Squat",
+    "category": "strength",
+    "equipment": [
+      "Dumbbell",
+      "Kettlebell"
+    ],
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Gluteus Maximus"
+    ]
+  },
+  {
+    "slug": "superman",
+    "name": "Superman",
+    "category": "core",
+    "equipment": [],
+    "primary_muscles": [
+      "Erector Spinae"
+    ],
+    "secondary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring",
+      "Rear Deltoid"
+    ]
+  },
+  {
+    "slug": "t-bar-row",
+    "name": "T-Bar Row",
+    "category": "strength",
+    "equipment": [
+      "T-Bar Machine",
+      "Barbell"
+    ],
+    "primary_muscles": [
+      "Mid Back",
+      "Latissimus Dorsi"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Rhomboid"
+    ]
+  },
+  {
+    "slug": "thoracic-cat-cow",
+    "name": "Thoracic Cat Cow",
+    "category": "warmup",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Erector Spinae",
+      "Multifidus"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ]
+  },
+  {
+    "slug": "thoracic-extension",
+    "name": "Thoracic Extension",
+    "category": "mobility",
+    "equipment": [
+      "Foam Roller",
+      "Bench"
+    ],
+    "primary_muscles": [
+      "Erector Spinae"
+    ],
+    "secondary_muscles": [
+      "Rhomboid"
+    ]
+  },
+  {
+    "slug": "thoracic-rotation",
+    "name": "Thoracic Rotation",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Erector Spinae",
+      "Oblique"
+    ],
+    "secondary_muscles": [
+      "Shoulder"
+    ]
+  },
+  {
+    "slug": "tibialis-raise",
+    "name": "Tibialis Raise",
+    "category": "isolation",
+    "equipment": [
+      "Bodyweight",
+      "Weight"
+    ],
+    "primary_muscles": [
+      "Tibialis Anterior"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "tire-flip",
+    "name": "Tire Flip",
+    "category": "functional",
+    "equipment": [
+      "Tire"
+    ],
+    "primary_muscles": [
+      "Gluteus Maximus",
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Shoulder",
+      "Quadriceps"
+    ]
+  },
+  {
+    "slug": "toe-touch",
+    "name": "Toe Touch",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Rectus Abdominis"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "trap-bar-deadlift",
+    "name": "Trap Bar Deadlift",
+    "category": "strength",
+    "equipment": [
+      "Trap Bar"
+    ],
+    "primary_muscles": [
+      "Quadriceps",
+      "Gluteus Maximus"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Lumbar Region",
+      "Trapezius"
+    ]
+  },
+  {
+    "slug": "trap-bar-jump",
+    "name": "Trap Bar Jump",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Quadriceps",
+      "Gluteus Maximus",
+      "Hamstring"
+    ],
+    "secondary_muscles": [
+      "Gastrocnemius",
+      "Core"
+    ]
+  },
+  {
+    "slug": "triceps-kickback",
+    "name": "Triceps Kickback",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Triceps (Lateral Head)"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "triceps-pushdown",
+    "name": "Triceps Pushdown",
+    "category": "isolation",
+    "equipment": [
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [],
+    "gif": "gifs/triceps-pushdown.gif",
+    "guide": "https://gymcheckapp.com/en/exercises/triceps-pushdown"
+  },
+  {
+    "slug": "upright-row",
+    "name": "Upright Row",
+    "category": "strength",
+    "equipment": [
+      "Barbell",
+      "Dumbbell",
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Lateral Deltoid",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ]
+  },
+  {
+    "slug": "v-up",
+    "name": "V-Up",
+    "category": "core",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Rectus Abdominis",
+      "Hip Flexors"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "wall-sit",
+    "name": "Wall Sit",
+    "category": "core",
+    "equipment": [
+      "Wall"
+    ],
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "world-greatest-stretch",
+    "name": "World Greatest Stretch",
+    "category": "mobility",
+    "equipment": [
+      "Bodyweight"
+    ],
+    "primary_muscles": [
+      "Hip Flexors",
+      "Erector Spinae"
+    ],
+    "secondary_muscles": [
+      "Hamstring",
+      "Core"
+    ]
+  },
+  {
+    "slug": "wrist-curl",
+    "name": "Wrist Curl",
+    "category": "isolation",
+    "equipment": [
+      "Barbell",
+      "Dumbbell"
+    ],
+    "primary_muscles": [
+      "Forearm Flexors"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "wrist-extension",
+    "name": "Wrist Extension",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Forearm Flexors"
+    ],
+    "secondary_muscles": []
+  },
+  {
+    "slug": "ytw-exercise",
+    "name": "YTW Exercise",
+    "category": "warmup",
+    "equipment": [
+      "Dumbbell",
+      "Cable Machine"
+    ],
+    "primary_muscles": [
+      "Rear Deltoid",
+      "Rhomboid"
+    ],
+    "secondary_muscles": [
+      "Rotator Cuff"
+    ]
+  },
+  {
+    "slug": "zottman-curl",
+    "name": "Zottman Curl",
+    "category": "strength",
+    "equipment": [],
+    "primary_muscles": [
+      "Biceps",
+      "Brachioradialis"
+    ],
+    "secondary_muscles": [
+      "Brachialis"
+    ]
+  }
+]
