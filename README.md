@@ -144,7 +144,7 @@ Yes. Credit GymCheck with a visible link and keep the watermark. Selling or redi
 Not yet. Clean 1080p files are planned for the paid API plans. If you need them, [tell us which exercises](https://gymcheckapp.com/en/developers).
 
 **How were the animations made?**
-Each exercise is animated and rendered in Blender with the same 3D character, then reviewed for form, clipping and lighting before release.
+Each exercise is animated and rendered in Blender with the same 3D character, then reviewed for form, clipping and lighting before release. The whole process is in [How I Made 280 3D Exercise Animations with Blender, Python and Claude](https://gymcheckapp.com/en/blog/how-i-made-3d-exercise-animations-blender-python).
 
 **Where can I read how to do an exercise?**
 39 exercises link to a guide with form cues and common mistakes. See the [GymCheck exercise library](https://gymcheckapp.com/en/exercises).
